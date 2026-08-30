@@ -1,0 +1,15 @@
+              precision    recall  f1-score   support
+
+    Rejected       0.95      0.97      0.96      6998
+    Approved       0.90      0.80      0.85      2000
+
+    accuracy                           0.94      8998
+   macro avg       0.92      0.89      0.90      8998
+weighted avg       0.93      0.94      0.93      8998
+
+
+Best Params:
+{'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 7, 'n_estimators': 200, 'subsample': 1.0}
+
+Final Metrics:
+{'Accuracy': 0.9358746388086241, 'Precision': 0.8968209704406024, 'Recall': 0.804, 'F1-Score': 0.8478776693909834, 'ROC-AUC': 0.9787431408973992}
